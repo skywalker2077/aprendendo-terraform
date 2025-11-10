@@ -3,6 +3,7 @@
 # Use variáveis de ambiente ou um arquivo de credenciais para produção.
 provider "aws" {
   region = "us-east-1"
+  profile = "aprendendo-terraform"
   # NÃO insira credenciais aqui. Use variáveis de ambiente, o arquivo ~/.aws/credentials
   # ou o AWS CLI/SDK para autenticação. Exemplos (não colocar literalmente):
   # access_key = "YOUR_ACCESS_KEY"
