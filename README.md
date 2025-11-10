@@ -86,3 +86,19 @@ Este repositório é apenas para aprendizado. Sinta-se à vontade para abrir iss
 
 ---
 Gerado como README inicial com instruções básicas em Português (BR).
+
+## Resumo da instância criada
+
+As informações abaixo correspondem à instância criada por este exemplo usando `terraform apply`.
+
+- ID da instância: `i-085b0c7052099f540`
+- Nome (tag `Name`): `ExemploInstancia`
+- Tipo: `t3.micro`
+- Estado: `running`
+- Região: `us-east-1`
+- Zona de disponibilidade: `us-east-1a`
+- IP público: `18.208.206.147`
+- DNS público: `ec2-18-208-206-147.compute-1.amazonaws.com`
+- IP privado: `172.31.13.204`
+
+OBS: Se você não precisar mais desta instância, rode `terraform destroy` no diretório do projeto para evitar custos.
