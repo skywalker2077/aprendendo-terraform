@@ -1,0 +1,18 @@
+# Terraform files to ignore
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+crash.log
+terraform.tfvars
+terraform.tfvars.json
+# Ignore CLI credentials and any potentially sensitive files
+*.pem
+*.key
+*.crt
+# VSCode and OS files
+.vscode/
+Thumbs.db
+ehthumbs.db
+desktop.ini
+__pycache__/
